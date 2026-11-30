@@ -1,0 +1,2487 @@
+{
+ "name": "Stand Tall (improved)",
+ "version": 2,
+ "session": {
+  "warmup_s": 120,
+  "rounds": 2,
+  "station_s": 60,
+  "stations_per_round": 6,
+  "cooldown_s": 60,
+  "total_min": 15.0,
+  "note": "Change warmup_s / rounds / station_s / cooldown_s to change session length; everything else is computed."
+ },
+ "days": [
+  "Sunday",
+  "Tuesday",
+  "Thursday"
+ ],
+ "slot_order": [
+  "Lower body",
+  "Push",
+  "Core",
+  "Lower body",
+  "Pull",
+  "Posture"
+ ],
+ "muscle_groups": {
+  "quads": "Quads",
+  "glutes": "Glutes",
+  "hams": "Hamstrings",
+  "calves": "Calves",
+  "abs": "Core: abs / deep core",
+  "obliques": "Core: obliques",
+  "lowback": "Lower back",
+  "chest": "Chest",
+  "delts": "Shoulders (front/side delts)",
+  "upperback": "Upper back & rear delts",
+  "lats": "Lats",
+  "triceps": "Triceps",
+  "biceps": "Biceps"
+ },
+ "schedule": {
+  "Beginner": {
+   "Sunday": {
+    "theme": "Foundation",
+    "exercises": [
+     "B01",
+     "B02",
+     "B03",
+     "B04",
+     "B05",
+     "B06"
+    ]
+   },
+   "Tuesday": {
+    "theme": "Balance & side core",
+    "exercises": [
+     "B07",
+     "B08",
+     "B09",
+     "B10",
+     "B11",
+     "B12"
+    ]
+   },
+   "Thursday": {
+    "theme": "Strength & posture",
+    "exercises": [
+     "B13",
+     "B14",
+     "B15",
+     "B16",
+     "B05",
+     "B17"
+    ]
+   }
+  },
+  "Regular": {
+   "Sunday": {
+    "theme": "Full-body strength",
+    "exercises": [
+     "R01",
+     "R02",
+     "R03",
+     "R04",
+     "R05",
+     "R06"
+    ]
+   },
+   "Tuesday": {
+    "theme": "Single-leg & arms",
+    "exercises": [
+     "R07",
+     "R08",
+     "R09",
+     "R10",
+     "R11",
+     "B06"
+    ]
+   },
+   "Thursday": {
+    "theme": "Hinge, overhead & lateral",
+    "exercises": [
+     "R12",
+     "R13",
+     "R14",
+     "R15",
+     "R05",
+     "B12"
+    ]
+   }
+  },
+  "Athlete": {
+   "Sunday": {
+    "theme": "Power & unilateral",
+    "exercises": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A05",
+     "A06"
+    ]
+   },
+   "Tuesday": {
+    "theme": "Explosive & rotation",
+    "exercises": [
+     "A07",
+     "A08",
+     "A09",
+     "A10",
+     "A11",
+     "A12"
+    ]
+   },
+   "Thursday": {
+    "theme": "Single-leg & slow strength",
+    "exercises": [
+     "A13",
+     "A14",
+     "A15",
+     "A16",
+     "A17",
+     "A18"
+    ]
+   }
+  }
+ },
+ "progression": [
+  {
+   "week": 1,
+   "Beginner": {
+    "work_s": 25,
+    "rest_s": 35
+   },
+   "Regular": {
+    "work_s": 35,
+    "rest_s": 25
+   },
+   "Athlete": {
+    "work_s": 40,
+    "rest_s": 20
+   },
+   "focus": "Learn the moves. Stop each set with 2-3 good reps still in the tank."
+  },
+  {
+   "week": 2,
+   "Beginner": {
+    "work_s": 30,
+    "rest_s": 30
+   },
+   "Regular": {
+    "work_s": 35,
+    "rest_s": 25
+   },
+   "Athlete": {
+    "work_s": 40,
+    "rest_s": 20
+   },
+   "focus": "Same moves, smoother form. Write down your reps."
+  },
+  {
+   "week": 3,
+   "Beginner": {
+    "work_s": 30,
+    "rest_s": 30
+   },
+   "Regular": {
+    "work_s": 40,
+    "rest_s": 20
+   },
+   "Athlete": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "focus": "More work time (progression by reps)."
+  },
+  {
+   "week": 4,
+   "Beginner": {
+    "work_s": 35,
+    "rest_s": 25
+   },
+   "Regular": {
+    "work_s": 40,
+    "rest_s": 20
+   },
+   "Athlete": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "focus": "More work time."
+  },
+  {
+   "week": 5,
+   "Beginner": {
+    "work_s": 35,
+    "rest_s": 25
+   },
+   "Regular": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "Athlete": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "focus": "Slow the lowering to 3 seconds on every rep."
+  },
+  {
+   "week": 6,
+   "Beginner": {
+    "work_s": 40,
+    "rest_s": 20
+   },
+   "Regular": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "Athlete": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "focus": "Beat week-5 reps with the same clean form."
+  },
+  {
+   "week": 7,
+   "Beginner": {
+    "work_s": 40,
+    "rest_s": 20
+   },
+   "Regular": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "Athlete": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "focus": "Try the harder version of any move that felt easy (Athlete: add the pauses)."
+  },
+  {
+   "week": 8,
+   "Beginner": {
+    "work_s": 40,
+    "rest_s": 20
+   },
+   "Regular": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "Athlete": {
+    "work_s": 45,
+    "rest_s": 15
+   },
+   "focus": "Re-test: count reps and compare with week 2. Ready? Move up a level."
+  }
+ ],
+ "balance": {
+  "Beginner": {
+   "quads": {
+    "main": 3,
+    "helper": 0,
+    "sets_per_week_main": 6
+   },
+   "glutes": {
+    "main": 5,
+    "helper": 2,
+    "sets_per_week_main": 10
+   },
+   "hams": {
+    "main": 2,
+    "helper": 1,
+    "sets_per_week_main": 4
+   },
+   "calves": {
+    "main": 2,
+    "helper": 0,
+    "sets_per_week_main": 4
+   },
+   "abs": {
+    "main": 2,
+    "helper": 5,
+    "sets_per_week_main": 4
+   },
+   "obliques": {
+    "main": 1,
+    "helper": 1,
+    "sets_per_week_main": 2
+   },
+   "lowback": {
+    "main": 1,
+    "helper": 4,
+    "sets_per_week_main": 2
+   },
+   "chest": {
+    "main": 3,
+    "helper": 0,
+    "sets_per_week_main": 6
+   },
+   "delts": {
+    "main": 0,
+    "helper": 8,
+    "sets_per_week_main": 0
+   },
+   "upperback": {
+    "main": 6,
+    "helper": 0,
+    "sets_per_week_main": 12
+   },
+   "lats": {
+    "main": 3,
+    "helper": 0,
+    "sets_per_week_main": 6
+   },
+   "triceps": {
+    "main": 3,
+    "helper": 0,
+    "sets_per_week_main": 6
+   },
+   "biceps": {
+    "main": 2,
+    "helper": 0,
+    "sets_per_week_main": 4
+   }
+  },
+  "Regular": {
+   "quads": {
+    "main": 3,
+    "helper": 0,
+    "sets_per_week_main": 6
+   },
+   "glutes": {
+    "main": 5,
+    "helper": 2,
+    "sets_per_week_main": 10
+   },
+   "hams": {
+    "main": 2,
+    "helper": 2,
+    "sets_per_week_main": 4
+   },
+   "calves": {
+    "main": 2,
+    "helper": 0,
+    "sets_per_week_main": 4
+   },
+   "abs": {
+    "main": 2,
+    "helper": 3,
+    "sets_per_week_main": 4
+   },
+   "obliques": {
+    "main": 1,
+    "helper": 2,
+    "sets_per_week_main": 2
+   },
+   "lowback": {
+    "main": 1,
+    "helper": 4,
+    "sets_per_week_main": 2
+   },
+   "chest": {
+    "main": 2,
+    "helper": 0,
+    "sets_per_week_main": 4
+   },
+   "delts": {
+    "main": 1,
+    "helper": 8,
+    "sets_per_week_main": 2
+   },
+   "upperback": {
+    "main": 5,
+    "helper": 2,
+    "sets_per_week_main": 10
+   },
+   "lats": {
+    "main": 2,
+    "helper": 1,
+    "sets_per_week_main": 4
+   },
+   "triceps": {
+    "main": 3,
+    "helper": 0,
+    "sets_per_week_main": 6
+   },
+   "biceps": {
+    "main": 3,
+    "helper": 0,
+    "sets_per_week_main": 6
+   }
+  },
+  "Athlete": {
+   "quads": {
+    "main": 3,
+    "helper": 2,
+    "sets_per_week_main": 6
+   },
+   "glutes": {
+    "main": 6,
+    "helper": 1,
+    "sets_per_week_main": 12
+   },
+   "hams": {
+    "main": 2,
+    "helper": 3,
+    "sets_per_week_main": 4
+   },
+   "calves": {
+    "main": 3,
+    "helper": 1,
+    "sets_per_week_main": 6
+   },
+   "abs": {
+    "main": 2,
+    "helper": 2,
+    "sets_per_week_main": 4
+   },
+   "obliques": {
+    "main": 1,
+    "helper": 3,
+    "sets_per_week_main": 2
+   },
+   "lowback": {
+    "main": 2,
+    "helper": 2,
+    "sets_per_week_main": 4
+   },
+   "chest": {
+    "main": 2,
+    "helper": 0,
+    "sets_per_week_main": 4
+   },
+   "delts": {
+    "main": 2,
+    "helper": 3,
+    "sets_per_week_main": 4
+   },
+   "upperback": {
+    "main": 6,
+    "helper": 2,
+    "sets_per_week_main": 12
+   },
+   "lats": {
+    "main": 3,
+    "helper": 1,
+    "sets_per_week_main": 6
+   },
+   "triceps": {
+    "main": 3,
+    "helper": 1,
+    "sets_per_week_main": 6
+   },
+   "biceps": {
+    "main": 2,
+    "helper": 1,
+    "sets_per_week_main": 4
+   }
+  }
+ },
+ "exercises": {
+  "B01": {
+   "id": "B01",
+   "name": "Chair squat",
+   "pattern": "Lower: quad-dominant",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "abs"
+   ],
+   "steps": [
+    "Stand in front of a sturdy chair, feet shoulder-width, toes slightly out.",
+    "Breathe in, push your hips back and bend your knees.",
+    "Lightly touch the chair with your buttocks (do not sit and relax).",
+    "Breathe out and push through your whole foot to stand tall."
+   ],
+   "cues": [
+    "Knees follow the line of your toes",
+    "Chest up, heels down",
+    "2-3 seconds down, 1-2 seconds up"
+   ],
+   "mistakes": [
+    "Knees caving inward",
+    "Dropping onto the chair",
+    "Heels lifting"
+   ],
+   "easier": "Use a higher seat or hold a counter for balance.",
+   "harder": null,
+   "img_start": "standing tall in front of a chair seen from the side, arms reaching forward",
+   "img_end": "squatting down with buttocks lightly touching the chair seat, arms reaching forward, back straight",
+   "img_glow": "the front of the thighs (quadriceps) and the buttocks (glutes)",
+   "why": "A squat/lunge pattern each session; time-efficient plans need one leg-pressing exercise; mix of two-leg and one-leg work.",
+   "sources": [
+    "IVE21",
+    "ACSM09"
+   ]
+  },
+  "B02": {
+   "id": "B02",
+   "name": "Wall push-up",
+   "pattern": "Upper: push",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "delts",
+    "abs"
+   ],
+   "steps": [
+    "Stand an arm's length from a wall, hands on the wall at chest height, slightly wider than shoulders.",
+    "Tighten your belly so your body is one straight line.",
+    "Breathe in and bend your elbows to bring your chest toward the wall.",
+    "Breathe out and push the wall away until your arms are straight."
+   ],
+   "cues": [
+    "Elbows about 45 degrees from your body",
+    "Heels can lift, body stays straight",
+    "Slow down, steady up"
+   ],
+   "mistakes": [
+    "Hips sagging or sticking out",
+    "Elbows flared wide",
+    "Head poking forward"
+   ],
+   "easier": "Stand a little closer to the wall.",
+   "harder": null,
+   "img_start": "standing leaning forward with straight arms, hands flat on a plain wall at chest height, body straight from head to heels",
+   "img_end": "elbows bent, chest close to the wall, body still in one straight line",
+   "img_glow": "the chest (pectorals) strongest, the back of the upper arms (triceps) and front shoulders lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "B03": {
+   "id": "B03",
+   "name": "Dead bug",
+   "pattern": "Core: anti-extension",
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques"
+   ],
+   "steps": [
+    "Lie on your back, arms straight up toward the ceiling, knees bent at 90 degrees above your hips.",
+    "Press your lower back gently into the floor.",
+    "Breathe out and slowly lower one arm behind you and the opposite heel toward the floor.",
+    "Return and switch sides."
+   ],
+   "cues": [
+    "Lower back stays touching the floor",
+    "Move slowly",
+    "Breathe out as you reach"
+   ],
+   "mistakes": [
+    "Back arching off the floor",
+    "Moving too fast",
+    "Holding your breath"
+   ],
+   "easier": "Move only the legs (heel taps) and keep arms still.",
+   "harder": null,
+   "img_start": "lying on his back on a mat, both arms pointing straight up, hips and knees bent 90 degrees with shins parallel to the floor",
+   "img_end": "lying on his back, right arm reaching back overhead near the floor and left leg straightened low just above the floor, other arm and leg still up",
+   "img_glow": "the belly (abdominal muscles)",
+   "why": "Core held still (isometric/anti-movement); position stands include isometric actions and all major groups.",
+   "sources": [
+    "ACSM09",
+    "ACSM26"
+   ]
+  },
+  "B04": {
+   "id": "B04",
+   "name": "Glute bridge",
+   "pattern": "Lower: hip-dominant",
+   "primary": [
+    "glutes",
+    "hams"
+   ],
+   "secondary": [
+    "lowback"
+   ],
+   "steps": [
+    "Lie on your back, knees bent, feet flat and hip-width apart.",
+    "Tighten your belly.",
+    "Breathe out, press through your heels and lift your hips until shoulders, hips and knees form a line.",
+    "Squeeze your buttocks for 1 second, then lower slowly."
+   ],
+   "cues": [
+    "Push through the heels",
+    "Ribs down, no back arch",
+    "Squeeze at the top"
+   ],
+   "mistakes": [
+    "Arching the lower back",
+    "Pushing through the toes",
+    "Knees falling in or out"
+   ],
+   "easier": "Lift your hips only half way.",
+   "harder": null,
+   "img_start": "lying on his back, knees bent, feet flat, arms by his sides, hips on the floor",
+   "img_end": "hips lifted so shoulders, hips and knees form a straight diagonal line, feet flat, arms on floor",
+   "img_glow": "the buttocks (glutes) strongest and the back of the thighs (hamstrings) lighter",
+   "why": "Hip/hamstring work so the back of the legs gets trained too (all major muscle groups).",
+   "sources": [
+    "ACSM26",
+    "WHO20",
+    "ACSM09"
+   ]
+  },
+  "B05": {
+   "id": "B05",
+   "name": "Door towel row",
+   "pattern": "Upper: pull",
+   "primary": [
+    "lats",
+    "upperback",
+    "biceps"
+   ],
+   "secondary": [
+    "delts"
+   ],
+   "steps": [
+    "Loop a strong bath towel around both handles of a sturdy closed door. Stand on the side where the door opens AWAY from you.",
+    "Hold one towel end in each hand, feet close to the door, and lean back until your arms are straight.",
+    "Breathe out, squeeze your shoulder blades and pull your chest toward the door.",
+    "Lower yourself back slowly until your arms are straight."
+   ],
+   "cues": [
+    "Body straight like a plank",
+    "Elbows close to your sides",
+    "Squeeze shoulder blades at the top"
+   ],
+   "mistakes": [
+    "Door not closed or latched",
+    "Shrugging shoulders to your ears",
+    "Bending at the hips"
+   ],
+   "easier": "Stand more upright (step your feet back from the door).",
+   "harder": "Walk your feet closer to the door so you lean back more.",
+   "img_start": "standing and leaning back with straight arms, holding the two ends of a towel looped around the handle of a closed door, body straight, feet near the door",
+   "img_end": "pulled himself toward the door, elbows bent and close to his sides, shoulder blades squeezed, body still straight and leaning back",
+   "img_glow": "the wide back muscles (lats) and the middle of the upper back strongest, the front of the upper arms (biceps) lighter",
+   "why": "One upper-body pull per session; inverted-row style pulling hit the lats hardest with the lowest low-back load (door row is a standing version; our inference).",
+   "sources": [
+    "IVE21",
+    "FEN09"
+   ]
+  },
+  "B06": {
+   "id": "B06",
+   "name": "Reverse snow angel",
+   "pattern": "Posture: upper back",
+   "primary": [
+    "upperback"
+   ],
+   "secondary": [
+    "lowback",
+    "delts"
+   ],
+   "steps": [
+    "Lie face down, forehead on a small towel, arms by your sides, palms down.",
+    "Lift your hands and arms a little off the floor.",
+    "Sweep your arms out and up past your shoulders toward overhead, like a snow angel.",
+    "Sweep back to your hips without touching the floor."
+   ],
+   "cues": [
+    "Keep your neck long, look at the floor",
+    "Arms just hover",
+    "Slow and smooth"
+   ],
+   "mistakes": [
+    "Lifting your head",
+    "Lifting the chest high and arching",
+    "Rushing the sweep"
+   ],
+   "easier": "Make a smaller sweep, only to shoulder height.",
+   "harder": null,
+   "img_start": "lying face down on a mat, seen from slightly above, arms by his sides with hands hovering just above the floor near his hips",
+   "img_end": "lying face down, arms swept out wide and forward overhead in a Y shape hovering just above the floor",
+   "img_glow": "the upper back between the shoulder blades and the back of the shoulders",
+   "why": "Prone arm lifts favour the middle/lower trapezius over the upper trapezius, good for posture balance.",
+   "sources": [
+    "COO07",
+    "ACSM26"
+   ]
+  },
+  "B07": {
+   "id": "B07",
+   "name": "Supported reverse lunge",
+   "pattern": "Lower: quad-dominant",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hams"
+   ],
+   "steps": [
+    "Stand side-on to a wall or chair with one hand on it for balance.",
+    "Step one foot back about two feet.",
+    "Bend both knees and lower until the back knee is close to the floor.",
+    "Push through the front heel to stand, then switch legs."
+   ],
+   "cues": [
+    "Front knee over the middle of the foot",
+    "Torso tall",
+    "Most of your weight on the front leg"
+   ],
+   "mistakes": [
+    "Front knee shooting forward past toes with heel lifting",
+    "Steps too short",
+    "Leaning over the front thigh"
+   ],
+   "easier": "Make the lunge smaller (bend only half way).",
+   "harder": null,
+   "img_start": "standing tall with one hand resting on the back of a chair for balance",
+   "img_end": "in a reverse lunge, back knee lowered close to the floor, front thigh nearly parallel, torso upright, one hand on the chair",
+   "img_glow": "the front of the thighs (quadriceps) and the buttocks (glutes)",
+   "why": "A squat/lunge pattern each session; time-efficient plans need one leg-pressing exercise; mix of two-leg and one-leg work.",
+   "sources": [
+    "IVE21",
+    "ACSM09"
+   ]
+  },
+  "B08": {
+   "id": "B08",
+   "name": "Incline push-up",
+   "pattern": "Upper: push",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "delts",
+    "abs"
+   ],
+   "steps": [
+    "Place your hands on a sturdy kitchen counter or heavy table edge, slightly wider than your shoulders.",
+    "Walk your feet back until your body is one straight line.",
+    "Breathe in and lower your chest toward the edge.",
+    "Breathe out and push back up."
+   ],
+   "cues": [
+    "Body straight from head to heels",
+    "Elbows about 45 degrees",
+    "Surface must not move"
+   ],
+   "mistakes": [
+    "Hips sagging",
+    "Using a chair that can slide",
+    "Half reps"
+   ],
+   "easier": "Wall push-up (B02).",
+   "harder": null,
+   "img_start": "in a high incline plank with straight arms, hands on the edge of a sturdy kitchen counter, body straight",
+   "img_end": "chest lowered close to the counter edge, elbows bent about 45 degrees, body straight",
+   "img_glow": "the chest (pectorals) strongest, triceps and front shoulders lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "B09": {
+   "id": "B09",
+   "name": "Knee side plank",
+   "pattern": "Core: obliques",
+   "primary": [
+    "obliques"
+   ],
+   "secondary": [
+    "abs",
+    "glutes"
+   ],
+   "steps": [
+    "Lie on your side, elbow under your shoulder, knees bent behind you.",
+    "Stack your hips and shoulders.",
+    "Lift your hips so your body is straight from head to knees.",
+    "Hold and breathe, then switch sides half way."
+   ],
+   "cues": [
+    "Elbow directly under shoulder",
+    "Hips pushed forward",
+    "Breathe normally"
+   ],
+   "mistakes": [
+    "Hips sagging",
+    "Rolling forward",
+    "Shrugging into the shoulder"
+   ],
+   "easier": "Hold for shorter bursts (10 seconds on, 5 off).",
+   "harder": null,
+   "img_start": "lying on his side propped on one forearm, knees bent, hips resting on the floor",
+   "img_end": "side plank on forearm and knees, hips lifted so body is straight from head to knees",
+   "img_glow": "the side of the waist (obliques)",
+   "why": "Fixes missing obliques; core included so all major muscle groups are covered.",
+   "sources": [
+    "ACSM26",
+    "ACSM09"
+   ]
+  },
+  "B10": {
+   "id": "B10",
+   "name": "Wall calf raise",
+   "pattern": "Lower: calves",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [],
+   "steps": [
+    "Stand facing a wall, fingertips on it for balance, feet hip-width.",
+    "Rise up onto the balls of your feet as high as you can.",
+    "Pause 1 second at the top.",
+    "Lower your heels slowly to the floor."
+   ],
+   "cues": [
+    "Straight up, not forward",
+    "Pause at the top",
+    "3 seconds down"
+   ],
+   "mistakes": [
+    "Bouncing",
+    "Rolling to the outside of the feet",
+    "Bending the knees"
+   ],
+   "easier": "Smaller range, or sit and do seated calf raises.",
+   "harder": null,
+   "img_start": "standing flat-footed facing a wall, fingertips lightly on the wall",
+   "img_end": "up on the balls of his feet, heels high, fingertips on the wall",
+   "img_glow": "the calves (back of the lower legs)",
+   "why": "Calves are a major muscle group; trained at least twice a week across the plan.",
+   "sources": [
+    "WHO20",
+    "SCH16"
+   ]
+  },
+  "B11": {
+   "id": "B11",
+   "name": "Prone lat pull-down",
+   "pattern": "Upper: pull",
+   "primary": [
+    "lats",
+    "upperback"
+   ],
+   "secondary": [
+    "lowback"
+   ],
+   "steps": [
+    "Lie face down, forehead on a small towel, arms stretched overhead, thumbs up.",
+    "Lift your arms slightly off the floor.",
+    "Pull your elbows down toward your ribs as if pulling down a bar, squeezing your shoulder blades.",
+    "Reach back out overhead without touching the floor."
+   ],
+   "cues": [
+    "Think 'elbows into back pockets'",
+    "Neck long",
+    "Arms hover the whole time"
+   ],
+   "mistakes": [
+    "Lifting the head",
+    "Shrugging",
+    "Arching the lower back hard"
+   ],
+   "easier": "Rest your arms on the floor between reps.",
+   "harder": null,
+   "img_start": "lying face down, arms stretched straight overhead hovering just above the floor",
+   "img_end": "lying face down, elbows pulled down toward the ribs in a W shape, hands near the shoulders, arms hovering",
+   "img_glow": "the wide back muscles (lats) and the middle of the upper back",
+   "why": "One upper-body pull per session; inverted-row style pulling hit the lats hardest with the lowest low-back load (door row is a standing version; our inference).",
+   "sources": [
+    "IVE21",
+    "FEN09"
+   ]
+  },
+  "B12": {
+   "id": "B12",
+   "name": "Wall slide with chin tuck",
+   "pattern": "Posture: upper back & neck",
+   "primary": [
+    "upperback"
+   ],
+   "secondary": [
+    "delts"
+   ],
+   "steps": [
+    "Stand facing a wall, toes about a foot away. Gently tuck your chin straight back (make a double chin).",
+    "Place your forearms or hands on the wall in a W shape, elbows at shoulder height.",
+    "Slide your arms up into a Y, then lift your hands an inch off the wall and squeeze your lower shoulder blades.",
+    "Return to the wall and slide back down to the W."
+   ],
+   "cues": [
+    "Chin back, not down",
+    "Ribs down, no back arch",
+    "Shoulders away from ears"
+   ],
+   "mistakes": [
+    "Shrugging",
+    "Arching the lower back",
+    "Pushing the head forward"
+   ],
+   "easier": "Skip the lift-off and only slide.",
+   "harder": null,
+   "img_start": "standing facing a wall, arms in a W against the wall",
+   "img_end": "standing facing a wall, arms slid up into a Y",
+   "img_glow": "the upper back between the shoulder blades",
+   "why": "Prone arm lifts favour the middle/lower trapezius over the upper trapezius, good for posture balance.",
+   "sources": [
+    "COO07",
+    "ACSM26"
+   ]
+  },
+  "B13": {
+   "id": "B13",
+   "name": "Squat to calf raise",
+   "pattern": "Lower: quad + calves",
+   "primary": [
+    "quads",
+    "glutes",
+    "calves"
+   ],
+   "secondary": [],
+   "steps": [
+    "Stand with feet shoulder-width.",
+    "Squat down as far as comfortable, chest up.",
+    "Stand up tall.",
+    "At the top, rise onto your toes for 1 second, then lower your heels."
+   ],
+   "cues": [
+    "Knees follow toes",
+    "Full stand before rising",
+    "Control the heels down"
+   ],
+   "mistakes": [
+    "Rushing the rise",
+    "Knees caving in",
+    "Losing balance forward"
+   ],
+   "easier": "Do the squat to a chair (B01), then the calf raise holding a wall.",
+   "harder": null,
+   "img_start": "in a bodyweight squat, thighs about parallel, arms reaching forward, heels down",
+   "img_end": "standing tall up on his toes with heels raised, arms by his sides",
+   "img_glow": "the front of the thighs (quadriceps), the buttocks and the calves",
+   "why": "A squat/lunge pattern each session; time-efficient plans need one leg-pressing exercise; mix of two-leg and one-leg work.",
+   "sources": [
+    "IVE21",
+    "ACSM09"
+   ]
+  },
+  "B14": {
+   "id": "B14",
+   "name": "Knee push-up",
+   "pattern": "Upper: push",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "delts",
+    "abs"
+   ],
+   "steps": [
+    "Hands on the floor slightly wider than your shoulders, knees on a mat.",
+    "Make a straight line from your head to your knees.",
+    "Breathe in and lower your chest to a fist above the floor.",
+    "Breathe out and push back up."
+   ],
+   "cues": [
+    "Straight line head to knees",
+    "Elbows about 45 degrees",
+    "Hands under shoulders"
+   ],
+   "mistakes": [
+    "Hips piking up",
+    "Elbows flared",
+    "Half reps"
+   ],
+   "easier": "Incline push-up (B08).",
+   "harder": null,
+   "img_start": "kneeling push-up position with straight arms, knees on a mat, body straight from head to knees",
+   "img_end": "chest lowered close to the floor, elbows bent about 45 degrees, body straight from head to knees",
+   "img_glow": "the chest (pectorals) strongest, triceps and front shoulders lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "B15": {
+   "id": "B15",
+   "name": "Bird dog",
+   "pattern": "Core: anti-rotation",
+   "primary": [
+    "abs",
+    "lowback"
+   ],
+   "secondary": [
+    "glutes"
+   ],
+   "steps": [
+    "Start on hands and knees, hands under shoulders, knees under hips.",
+    "Tighten your belly.",
+    "Reach one arm forward and the opposite leg back until both are level with your body.",
+    "Hold 2 seconds, return, switch sides."
+   ],
+   "cues": [
+    "Hips stay level",
+    "Reach long, not high",
+    "Neck in line with your back"
+   ],
+   "mistakes": [
+    "Twisting the hips",
+    "Arching the back",
+    "Rushing"
+   ],
+   "easier": "Move only one arm or one leg at a time.",
+   "harder": null,
+   "img_start": "on hands and knees on a mat, back flat, looking at the floor",
+   "img_end": "on one hand and one knee, opposite arm extended forward and opposite leg extended straight back, both level with the back",
+   "img_glow": "the lower back muscles along the spine, the belly and the buttock of the lifted leg",
+   "why": "Core held still (isometric/anti-movement); position stands include isometric actions and all major groups.",
+   "sources": [
+    "ACSM09",
+    "ACSM26"
+   ]
+  },
+  "B16": {
+   "id": "B16",
+   "name": "Hip hinge",
+   "pattern": "Lower: hip-dominant",
+   "primary": [
+    "hams",
+    "glutes"
+   ],
+   "secondary": [
+    "lowback"
+   ],
+   "steps": [
+    "Stand with feet hip-width, soft knees, hands on hips.",
+    "Push your hips back like closing a car door with your bottom.",
+    "Lower your chest until you feel a stretch in the back of your thighs, back flat.",
+    "Squeeze your buttocks and stand up tall."
+   ],
+   "cues": [
+    "Hips go back, not down",
+    "Back stays flat",
+    "Stretch the back of the thighs"
+   ],
+   "mistakes": [
+    "Rounding the back",
+    "Squatting instead of hinging",
+    "Locking the knees"
+   ],
+   "easier": "Stand a foot in front of a wall and tap your bottom to it.",
+   "harder": null,
+   "img_start": "standing tall, feet hip-width, hands on hips",
+   "img_end": "hips pushed far back, torso tilted forward about 45 degrees with a flat back, knees slightly bent, hands on hips",
+   "img_glow": "the back of the thighs (hamstrings) and the buttocks",
+   "why": "Hip/hamstring work so the back of the legs gets trained too (all major muscle groups).",
+   "sources": [
+    "ACSM26",
+    "WHO20",
+    "ACSM09"
+   ]
+  },
+  "B17": {
+   "id": "B17",
+   "name": "Prone T raise",
+   "pattern": "Posture: upper back",
+   "primary": [
+    "upperback"
+   ],
+   "secondary": [
+    "delts"
+   ],
+   "steps": [
+    "Lie face down, forehead on a small towel, arms out to the sides like a T, thumbs pointing up.",
+    "Squeeze your shoulder blades together and down.",
+    "Lift both arms a few inches.",
+    "Hold 2 seconds and lower slowly."
+   ],
+   "cues": [
+    "Thumbs up",
+    "Shoulders away from ears",
+    "Small, controlled lift"
+   ],
+   "mistakes": [
+    "Shrugging",
+    "Lifting the head",
+    "Swinging the arms"
+   ],
+   "easier": "Do one arm at a time.",
+   "harder": null,
+   "img_start": "lying face down, arms out to the sides in a T resting on the floor, thumbs up",
+   "img_end": "lying face down, both arms lifted a few inches off the floor in a T, shoulder blades squeezed together",
+   "img_glow": "the middle of the upper back between the shoulder blades and the back of the shoulders",
+   "why": "Prone arm lifts favour the middle/lower trapezius over the upper trapezius, good for posture balance.",
+   "sources": [
+    "COO07",
+    "ACSM26"
+   ]
+  },
+  "R01": {
+   "id": "R01",
+   "name": "Tempo squat + calf raise",
+   "pattern": "Lower: quad-dominant + calves",
+   "primary": [
+    "quads",
+    "glutes",
+    "calves"
+   ],
+   "secondary": [
+    "abs"
+   ],
+   "steps": [
+    "Feet shoulder-width, toes slightly out.",
+    "Lower for a slow count of 3 and pause 1 second at the bottom.",
+    "Stand up strongly.",
+    "At the top rise onto your toes for 1 second, then lower your heels."
+   ],
+   "cues": [
+    "3 seconds down, 1 pause, up, toes",
+    "Knees follow toes",
+    "Chest proud"
+   ],
+   "mistakes": [
+    "Bouncing at the bottom",
+    "Heels lifting in the squat",
+    "Knees caving"
+   ],
+   "easier": "Chair squat (B01) without the calf raise.",
+   "harder": null,
+   "img_start": "deep bodyweight squat, thighs parallel to the floor, heels down, chest up, arms forward",
+   "img_end": "standing tall up on his toes with heels raised high, arms by his sides",
+   "img_glow": "the front of the thighs (quadriceps), the buttocks and the calves",
+   "why": "A squat/lunge pattern each session; time-efficient plans need one leg-pressing exercise; mix of two-leg and one-leg work.",
+   "sources": [
+    "IVE21",
+    "ACSM09"
+   ]
+  },
+  "R02": {
+   "id": "R02",
+   "name": "Push-up",
+   "pattern": "Upper: push",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "delts",
+    "abs"
+   ],
+   "steps": [
+    "Hands slightly wider than shoulders, toes on the floor, body straight.",
+    "Squeeze belly and buttocks.",
+    "Lower your chest to a fist above the floor.",
+    "Push the floor away to straight arms."
+   ],
+   "cues": [
+    "One straight line",
+    "Elbows about 45 degrees",
+    "Full range"
+   ],
+   "mistakes": [
+    "Hips sagging or piking",
+    "Elbows flared like a T",
+    "Half reps"
+   ],
+   "easier": "Knee push-up (B14).",
+   "harder": null,
+   "img_start": "high plank push-up position with straight arms, body straight from head to heels",
+   "img_end": "bottom of a push-up, chest a fist above the floor, elbows bent about 45 degrees, body straight",
+   "img_glow": "the chest (pectorals) strongest, triceps and front shoulders lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "R03": {
+   "id": "R03",
+   "name": "Forearm plank",
+   "pattern": "Core: anti-extension",
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques",
+    "delts"
+   ],
+   "steps": [
+    "Forearms on the floor, elbows under shoulders.",
+    "Step your feet back, body straight.",
+    "Squeeze belly and buttocks, tuck the tail slightly.",
+    "Hold and breathe."
+   ],
+   "cues": [
+    "Straight line",
+    "Push the floor away",
+    "Breathe slowly"
+   ],
+   "mistakes": [
+    "Hips sagging",
+    "Bottom high",
+    "Holding breath"
+   ],
+   "easier": "Knee plank.",
+   "harder": null,
+   "img_start": "kneeling on a mat on his forearms getting ready",
+   "img_end": "forearm plank, body straight from head to heels, forearms on the floor, elbows under shoulders",
+   "img_glow": "the belly (abdominal muscles)",
+   "why": "Core held still (isometric/anti-movement); position stands include isometric actions and all major groups.",
+   "sources": [
+    "ACSM09",
+    "ACSM26"
+   ]
+  },
+  "R04": {
+   "id": "R04",
+   "name": "Single-leg glute bridge",
+   "pattern": "Lower: hip-dominant",
+   "primary": [
+    "glutes",
+    "hams"
+   ],
+   "secondary": [
+    "lowback"
+   ],
+   "steps": [
+    "Lie on your back, knees bent, one foot flat and the other leg held up straight or bent.",
+    "Press through the heel on the floor.",
+    "Lift your hips level, squeeze 1 second.",
+    "Lower slowly. Switch legs half way."
+   ],
+   "cues": [
+    "Hips stay level",
+    "Push through the heel",
+    "No back arch"
+   ],
+   "mistakes": [
+    "Hips tilting",
+    "Arching the back",
+    "Pushing through toes"
+   ],
+   "easier": "Glute bridge with both feet (B04).",
+   "harder": null,
+   "img_start": "lying on his back, one knee bent with foot flat, other leg extended straight up at an angle, hips on the floor",
+   "img_end": "hips lifted high on one leg, the other leg extended straight in line with the thigh, body straight from shoulders to knee",
+   "img_glow": "the buttocks (glutes) strongest and the back of the thighs lighter",
+   "why": "Hip/hamstring work so the back of the legs gets trained too (all major muscle groups).",
+   "sources": [
+    "ACSM26",
+    "WHO20",
+    "ACSM09"
+   ]
+  },
+  "R05": {
+   "id": "R05",
+   "name": "Door towel row (deep lean)",
+   "pattern": "Upper: pull",
+   "primary": [
+    "lats",
+    "upperback",
+    "biceps"
+   ],
+   "secondary": [
+    "delts"
+   ],
+   "steps": [
+    "Same set-up as B05: towel around the handles of a sturdy closed door that opens away from you.",
+    "Walk your feet closer to the door so you lean back further.",
+    "Pull your chest to your hands, squeeze 1 second.",
+    "Lower slowly for 3 seconds."
+   ],
+   "cues": [
+    "Body straight",
+    "Elbows close",
+    "3 seconds down"
+   ],
+   "mistakes": [
+    "Door not latched",
+    "Hips sagging",
+    "Shrugging"
+   ],
+   "easier": "Door towel row, more upright (B05).",
+   "harder": null,
+   "img_start": "leaning back at a deep angle with straight arms holding a towel looped around a closed door handle, feet near the bottom of the door, body straight",
+   "img_end": "pulled himself up toward the door handle, elbows bent close to his sides, body straight",
+   "img_glow": "the wide back muscles (lats) and middle upper back strongest, biceps lighter",
+   "why": "One upper-body pull per session; inverted-row style pulling hit the lats hardest with the lowest low-back load (door row is a standing version; our inference).",
+   "sources": [
+    "IVE21",
+    "FEN09"
+   ]
+  },
+  "R06": {
+   "id": "R06",
+   "name": "Prone Y-T-W",
+   "pattern": "Posture: upper back",
+   "primary": [
+    "upperback"
+   ],
+   "secondary": [
+    "delts",
+    "lowback"
+   ],
+   "steps": [
+    "Lie face down, forehead on a towel.",
+    "Y: arms overhead in a Y, thumbs up, lift and lower 3 times.",
+    "T: arms out to the sides, lift and lower 3 times.",
+    "W: elbows bent at your sides, squeeze shoulder blades, lift and lower 3 times. Repeat."
+   ],
+   "cues": [
+    "Thumbs up",
+    "Shoulders away from ears",
+    "Small lifts with a squeeze"
+   ],
+   "mistakes": [
+    "Lifting the head",
+    "Arching the low back",
+    "Rushing"
+   ],
+   "easier": "Do only the T and W.",
+   "harder": null,
+   "img_start": "lying face down with arms overhead in a Y shape resting on the floor, thumbs up",
+   "img_end": "lying face down with arms lifted in a W shape, elbows bent and pulled back, shoulder blades squeezed",
+   "img_glow": "the upper back between and below the shoulder blades and the back of the shoulders",
+   "why": "Prone arm lifts favour the middle/lower trapezius over the upper trapezius, good for posture balance.",
+   "sources": [
+    "COO07",
+    "ACSM26"
+   ]
+  },
+  "R07": {
+   "id": "R07",
+   "name": "Reverse lunge",
+   "pattern": "Lower: quad-dominant",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hams"
+   ],
+   "steps": [
+    "Stand tall, hands on hips.",
+    "Step one foot back.",
+    "Lower until the back knee nearly touches the floor.",
+    "Push through the front heel to stand. Alternate legs."
+   ],
+   "cues": [
+    "Torso tall",
+    "Front knee over mid-foot",
+    "Controlled down"
+   ],
+   "mistakes": [
+    "Back knee slamming",
+    "Too-short step",
+    "Wobbling knee"
+   ],
+   "easier": "Supported reverse lunge (B07).",
+   "harder": null,
+   "img_start": "standing tall with hands on hips",
+   "img_end": "reverse lunge with back knee just above the floor, front thigh parallel, torso upright, hands on hips",
+   "img_glow": "the front of the thighs (quadriceps) and the buttocks",
+   "why": "A squat/lunge pattern each session; time-efficient plans need one leg-pressing exercise; mix of two-leg and one-leg work.",
+   "sources": [
+    "IVE21",
+    "ACSM09"
+   ]
+  },
+  "R08": {
+   "id": "R08",
+   "name": "Close-grip push-up",
+   "pattern": "Upper: push",
+   "primary": [
+    "triceps",
+    "chest"
+   ],
+   "secondary": [
+    "delts"
+   ],
+   "steps": [
+    "Hands under your shoulders, a bit narrower than a normal push-up.",
+    "Body straight.",
+    "Lower with elbows brushing your sides.",
+    "Push back up."
+   ],
+   "cues": [
+    "Elbows close to the body",
+    "Straight line",
+    "Full range"
+   ],
+   "mistakes": [
+    "Elbows flaring",
+    "Hips sagging",
+    "Hands too far forward"
+   ],
+   "easier": "Do it on your knees or on a counter.",
+   "harder": null,
+   "img_start": "high plank with straight arms, hands directly under the shoulders close together, body straight",
+   "img_end": "bottom of a narrow push-up, elbows bent and tucked along his sides, chest near the floor",
+   "img_glow": "the back of the upper arms (triceps) strongest and the chest lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "R09": {
+   "id": "R09",
+   "name": "Side plank",
+   "pattern": "Core: obliques",
+   "primary": [
+    "obliques"
+   ],
+   "secondary": [
+    "abs",
+    "glutes"
+   ],
+   "steps": [
+    "Lie on your side, elbow under shoulder, legs straight and stacked.",
+    "Lift your hips so your body is straight from head to feet.",
+    "Hold and breathe.",
+    "Switch sides half way."
+   ],
+   "cues": [
+    "Elbow under shoulder",
+    "Hips forward and high",
+    "Straight line"
+   ],
+   "mistakes": [
+    "Hips sagging",
+    "Rolling forward",
+    "Holding breath"
+   ],
+   "easier": "Knee side plank (B09).",
+   "harder": null,
+   "img_start": "lying on his side propped on his forearm, legs straight and stacked, hips on the floor",
+   "img_end": "full side plank on forearm and feet, hips lifted, body straight from head to feet",
+   "img_glow": "the side of the waist (obliques)",
+   "why": "Fixes missing obliques; core included so all major muscle groups are covered.",
+   "sources": [
+    "ACSM26",
+    "ACSM09"
+   ]
+  },
+  "R10": {
+   "id": "R10",
+   "name": "Single-leg calf raise",
+   "pattern": "Lower: calves",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [],
+   "steps": [
+    "Stand on one foot, fingertips on a wall.",
+    "Rise as high as you can onto the ball of the foot.",
+    "Pause 1 second.",
+    "Lower slowly for 3 seconds. Switch legs half way."
+   ],
+   "cues": [
+    "Big range",
+    "Pause at the top",
+    "Slow down"
+   ],
+   "mistakes": [
+    "Bouncing",
+    "Bending the knee",
+    "Rolling outward"
+   ],
+   "easier": "Two-leg wall calf raise (B10).",
+   "harder": null,
+   "img_start": "standing on one flat foot facing a wall, other foot lifted behind, fingertips on the wall",
+   "img_end": "up on the ball of one foot with heel high, other foot lifted, fingertips on the wall",
+   "img_glow": "the calf of the standing leg",
+   "why": "Calves are a major muscle group; trained at least twice a week across the plan.",
+   "sources": [
+    "WHO20",
+    "SCH16"
+   ]
+  },
+  "R11": {
+   "id": "R11",
+   "name": "Door towel biceps curl",
+   "pattern": "Upper: pull (arms)",
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "lats",
+    "upperback"
+   ],
+   "steps": [
+    "Towel around the handles of a sturdy closed door that opens away from you, palms facing up.",
+    "Lean back with straight arms, body straight.",
+    "Bend only your elbows to curl yourself toward the door, hands coming toward your forehead.",
+    "Lower slowly."
+   ],
+   "cues": [
+    "Palms up",
+    "Only the elbows bend",
+    "Body stays straight"
+   ],
+   "mistakes": [
+    "Pulling with the back like a row",
+    "Door not latched",
+    "Hips sagging"
+   ],
+   "easier": "Stand more upright.",
+   "harder": null,
+   "img_start": "leaning back with straight arms, palms up, holding a towel looped around a closed door handle, body straight",
+   "img_end": "elbows bent sharply with hands near his forehead, upper arms still pointing toward the door, body straight and closer to the door",
+   "img_glow": "the front of the upper arms (biceps)",
+   "why": "Push-ups did not grow the biceps in a trial, so a direct pull/curl is added.",
+   "sources": [
+    "KIK17",
+    "IVE21"
+   ]
+  },
+  "R12": {
+   "id": "R12",
+   "name": "Lateral lunge",
+   "pattern": "Lower: quad + inner thigh",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hams"
+   ],
+   "steps": [
+    "Stand with feet wide, toes forward.",
+    "Shift your hips back and to one side, bending that knee; keep the other leg straight.",
+    "Push back to the middle.",
+    "Alternate sides."
+   ],
+   "cues": [
+    "Hips back",
+    "Bent knee follows toes",
+    "Both feet flat"
+   ],
+   "mistakes": [
+    "Knee caving in",
+    "Rounding the back",
+    "Lifting the heel"
+   ],
+   "easier": "Smaller side squat holding a chair.",
+   "harder": null,
+   "img_start": "standing with feet very wide apart, hands clasped at chest",
+   "img_end": "shifted to one side in a deep side lunge, that knee bent and hips back, other leg straight, both feet flat",
+   "img_glow": "the front of the thighs, the inner thighs and the buttocks",
+   "why": "A squat/lunge pattern each session; time-efficient plans need one leg-pressing exercise; mix of two-leg and one-leg work.",
+   "sources": [
+    "IVE21",
+    "ACSM09"
+   ]
+  },
+  "R13": {
+   "id": "R13",
+   "name": "Pike push-up",
+   "pattern": "Upper: push (overhead)",
+   "primary": [
+    "delts",
+    "triceps"
+   ],
+   "secondary": [
+    "upperback"
+   ],
+   "steps": [
+    "Start in a push-up position, then walk your feet in and lift your hips into an upside-down V.",
+    "Hands shoulder-width, head between your arms.",
+    "Bend your elbows and lower the top of your head toward the floor in front of your hands.",
+    "Push back up."
+   ],
+   "cues": [
+    "Hips high",
+    "Head travels forward of the hands (triangle)",
+    "Slow down"
+   ],
+   "mistakes": [
+    "Hips dropping into a push-up",
+    "Elbows flared",
+    "Crashing the head"
+   ],
+   "easier": "Hands on a sturdy bench or counter edge, or do a push-up instead.",
+   "harder": null,
+   "img_start": "inverted V position, hands and feet on the floor, hips high, arms straight, head between arms",
+   "img_end": "inverted V with elbows bent, top of head lowered toward the floor in front of his hands, hips still high",
+   "img_glow": "the shoulders (deltoids) strongest and the triceps lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "R14": {
+   "id": "R14",
+   "name": "Bird dog crunch",
+   "pattern": "Core: anti-rotation",
+   "primary": [
+    "abs",
+    "lowback"
+   ],
+   "secondary": [
+    "glutes",
+    "obliques"
+   ],
+   "steps": [
+    "Start on hands and knees.",
+    "Extend one arm forward and the opposite leg back.",
+    "Bring the elbow and knee together under your belly.",
+    "Extend again. Switch sides half way."
+   ],
+   "cues": [
+    "Hips level",
+    "Reach long",
+    "Slow"
+   ],
+   "mistakes": [
+    "Twisting",
+    "Arching",
+    "Rushing"
+   ],
+   "easier": "Bird dog (B15).",
+   "harder": null,
+   "img_start": "on one hand and one knee with the opposite arm and leg extended straight and level with the back",
+   "img_end": "on hands and knees with elbow and opposite knee brought together under the belly, back slightly rounded",
+   "img_glow": "the belly and the lower back",
+   "why": "Core held still (isometric/anti-movement); position stands include isometric actions and all major groups.",
+   "sources": [
+    "ACSM09",
+    "ACSM26"
+   ]
+  },
+  "R15": {
+   "id": "R15",
+   "name": "Single-leg hip hinge (wall-supported)",
+   "pattern": "Lower: hip-dominant",
+   "primary": [
+    "hams",
+    "glutes"
+   ],
+   "secondary": [
+    "lowback"
+   ],
+   "steps": [
+    "Stand on one leg, fingertips of one hand on a wall.",
+    "Hinge at the hip: chest goes down, free leg goes back, in one straight line.",
+    "Stop when you feel a stretch behind the standing thigh.",
+    "Squeeze the buttock to stand. Switch legs half way."
+   ],
+   "cues": [
+    "Hips square to the floor",
+    "Back flat",
+    "Soft standing knee"
+   ],
+   "mistakes": [
+    "Rounding the back",
+    "Opening the hip sideways",
+    "Bending the knee a lot"
+   ],
+   "easier": "Two-leg hip hinge (B16).",
+   "harder": null,
+   "img_start": "standing tall on one leg, fingertips of one hand touching a wall, other foot slightly off the floor",
+   "img_end": "single-leg Romanian deadlift: torso tilted forward near horizontal, free leg extended straight back in line with the torso, fingertips on the wall",
+   "img_glow": "the back of the standing thigh (hamstrings) and the buttock",
+   "why": "Hip/hamstring work so the back of the legs gets trained too (all major muscle groups).",
+   "sources": [
+    "ACSM26",
+    "WHO20",
+    "ACSM09"
+   ]
+  },
+  "A01": {
+   "id": "A01",
+   "name": "Jump squat",
+   "pattern": "Lower: power",
+   "primary": [
+    "quads",
+    "glutes",
+    "calves"
+   ],
+   "secondary": [],
+   "steps": [
+    "Squat down with arms back.",
+    "Jump up explosively, arms swing forward.",
+    "Land softly on the balls of your feet, then heels.",
+    "Sink straight into the next squat."
+   ],
+   "cues": [
+    "Quiet, soft landings",
+    "Knees follow toes",
+    "Reset if form fades"
+   ],
+   "mistakes": [
+    "Stiff-legged landings",
+    "Knees caving on landing",
+    "Jumping when tired and sloppy"
+   ],
+   "easier": "Tempo squat (R01).",
+   "harder": null,
+   "img_start": "in a quarter squat with arms swung back, ready to jump",
+   "img_end": "in mid-air after jumping straight up, legs extended, arms reaching up",
+   "img_glow": "the front of the thighs, the buttocks and the calves",
+   "why": "Power move: light load (bodyweight), fast up-phase; quads, glutes and calves.",
+   "sources": [
+    "ACSM09",
+    "ACSM26"
+   ]
+  },
+  "A02": {
+   "id": "A02",
+   "name": "Archer push-up",
+   "pattern": "Upper: push",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "delts",
+    "abs"
+   ],
+   "steps": [
+    "Push-up position with hands very wide.",
+    "Shift your weight toward one hand, bending that elbow; the other arm stays straight.",
+    "Lower until your chest is near that hand.",
+    "Push back to the middle. Alternate sides."
+   ],
+   "cues": [
+    "Working elbow at 45 degrees",
+    "Straight arm stays long",
+    "Body straight"
+   ],
+   "mistakes": [
+    "Twisting the hips",
+    "Bending both arms equally",
+    "Half range"
+   ],
+   "easier": "Wide push-up, or archer on knees.",
+   "harder": null,
+   "img_start": "high plank with very wide hands and straight arms, body straight",
+   "img_end": "shifted to one side: one elbow bent with chest near that hand, the other arm straight out to the side, body straight",
+   "img_glow": "the chest strongest, triceps and front shoulders lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "A03": {
+   "id": "A03",
+   "name": "Hollow body hold",
+   "pattern": "Core: anti-extension",
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques"
+   ],
+   "steps": [
+    "Lie on your back, press your lower back into the floor.",
+    "Lift your shoulders, arms and straight legs off the floor.",
+    "Make a shallow banana shape, lower back stays down.",
+    "Hold and breathe."
+   ],
+   "cues": [
+    "Lower back glued down",
+    "Ribs down",
+    "Legs only as low as you can control"
+   ],
+   "mistakes": [
+    "Back arching",
+    "Neck strain",
+    "Holding breath"
+   ],
+   "easier": "Tuck hollow (knees bent) or arms by your sides.",
+   "harder": null,
+   "img_start": "lying flat on his back on a mat, arms overhead on the floor",
+   "img_end": "hollow body hold: shoulders and straight arms lifted off the floor overhead, straight legs lifted a little off the floor, lower back pressed down",
+   "img_glow": "the belly (abdominal muscles)",
+   "why": "Core held still (isometric/anti-movement); position stands include isometric actions and all major groups.",
+   "sources": [
+    "ACSM09",
+    "ACSM26"
+   ]
+  },
+  "A04": {
+   "id": "A04",
+   "name": "Single-leg hip thrust",
+   "pattern": "Lower: hip-dominant",
+   "primary": [
+    "glutes",
+    "hams"
+   ],
+   "secondary": [
+    "quads"
+   ],
+   "steps": [
+    "Sit on the floor with your upper back against the edge of a sturdy sofa.",
+    "One foot flat, the other leg lifted.",
+    "Drive through the heel and lift your hips until your body is flat like a table.",
+    "Lower slowly. Switch legs half way."
+   ],
+   "cues": [
+    "Chin tucked, ribs down",
+    "Hips level",
+    "Pause at the top"
+   ],
+   "mistakes": [
+    "Arching the low back",
+    "Sofa sliding",
+    "Hips tilting"
+   ],
+   "easier": "Single-leg glute bridge (R04), or both feet on the floor.",
+   "harder": null,
+   "img_start": "sitting on the floor with his upper back against the edge of a sofa, one foot flat with knee bent, other leg lifted, hips low",
+   "img_end": "hips driven up level with his knee so torso and thigh are flat like a table, upper back on the sofa edge, one leg lifted",
+   "img_glow": "the buttocks (glutes) strongest and the back of the thigh lighter",
+   "why": "Hip/hamstring work so the back of the legs gets trained too (all major muscle groups).",
+   "sources": [
+    "ACSM26",
+    "WHO20",
+    "ACSM09"
+   ]
+  },
+  "A05": {
+   "id": "A05",
+   "name": "Single-arm door towel row",
+   "pattern": "Upper: pull",
+   "primary": [
+    "lats",
+    "upperback",
+    "biceps"
+   ],
+   "secondary": [
+    "obliques"
+   ],
+   "steps": [
+    "Towel around the handles of a sturdy closed door that opens away from you; hold both ends in ONE hand.",
+    "Lean back with a straight arm, feet close to the door.",
+    "Pull your chest toward the door without twisting.",
+    "Lower for 3 seconds. Switch arms half way."
+   ],
+   "cues": [
+    "Shoulders square, no twisting",
+    "Elbow close",
+    "Slow down"
+   ],
+   "mistakes": [
+    "Rotating the body open",
+    "Door not latched",
+    "Shrugging"
+   ],
+   "easier": "Two-arm deep-lean row (R05).",
+   "harder": null,
+   "img_start": "leaning back holding a towel looped around a door handle with ONE hand, arm straight, body straight, other arm by his side",
+   "img_end": "pulled toward the door with one elbow bent back close to his side, shoulders square, body straight",
+   "img_glow": "the wide back muscle (lat) and the upper back on the pulling side, the biceps lighter",
+   "why": "One upper-body pull per session; inverted-row style pulling hit the lats hardest with the lowest low-back load (door row is a standing version; our inference).",
+   "sources": [
+    "IVE21",
+    "FEN09"
+   ]
+  },
+  "A06": {
+   "id": "A06",
+   "name": "Prone swimmer",
+   "pattern": "Posture: upper back",
+   "primary": [
+    "upperback",
+    "lowback"
+   ],
+   "secondary": [
+    "delts",
+    "lats"
+   ],
+   "steps": [
+    "Lie face down, arms overhead, lifted slightly.",
+    "Sweep both arms around to your lower back, bending the elbows so the hands meet behind you.",
+    "Sweep back to overhead.",
+    "Keep arms and chest just off the floor the whole time."
+   ],
+   "cues": [
+    "Neck long",
+    "Squeeze shoulder blades",
+    "Smooth and slow"
+   ],
+   "mistakes": [
+    "Lifting the head",
+    "Touching the floor to rest",
+    "Arching too much"
+   ],
+   "easier": "Prone Y-T-W (R06).",
+   "harder": null,
+   "img_start": "lying face down with arms stretched overhead hovering above the floor, chest slightly lifted",
+   "img_end": "lying face down with hands brought behind his lower back, elbows bent, chest slightly lifted",
+   "img_glow": "the upper back, the back of the shoulders and the lower back",
+   "why": "Prone arm lifts favour the middle/lower trapezius over the upper trapezius, good for posture balance.",
+   "sources": [
+    "COO07",
+    "ACSM26"
+   ]
+  },
+  "A07": {
+   "id": "A07",
+   "name": "Jump lunge",
+   "pattern": "Lower: power",
+   "primary": [
+    "quads",
+    "glutes",
+    "calves"
+   ],
+   "secondary": [
+    "hams"
+   ],
+   "steps": [
+    "Start in a lunge.",
+    "Jump up and switch legs in the air.",
+    "Land softly into a lunge on the other side.",
+    "Keep going; rest if landings get loud."
+   ],
+   "cues": [
+    "Soft landings",
+    "Torso tall",
+    "Front knee over mid-foot"
+   ],
+   "mistakes": [
+    "Back knee banging the floor",
+    "Knee caving",
+    "Going sloppy when tired"
+   ],
+   "easier": "Reverse lunge (R07).",
+   "harder": null,
+   "img_start": "in a lunge with back knee near the floor, torso upright, arms in running position",
+   "img_end": "in mid-air switching legs, both feet off the floor, torso upright",
+   "img_glow": "the front of the thighs, the buttocks and the calves",
+   "why": "Power move: light load (bodyweight), fast up-phase; quads, glutes and calves.",
+   "sources": [
+    "ACSM09",
+    "ACSM26"
+   ]
+  },
+  "A08": {
+   "id": "A08",
+   "name": "Feet-elevated pike push-up",
+   "pattern": "Upper: push (overhead)",
+   "primary": [
+    "delts",
+    "triceps"
+   ],
+   "secondary": [
+    "upperback"
+   ],
+   "steps": [
+    "Place your feet on a sturdy chair or step and your hands on the floor.",
+    "Walk your hands back until your hips are high above your shoulders.",
+    "Lower the top of your head toward the floor in front of your hands.",
+    "Push back up."
+   ],
+   "cues": [
+    "Hips stacked high",
+    "Head forward of the hands",
+    "Slow down"
+   ],
+   "mistakes": [
+    "Hips dropping",
+    "Elbows flared",
+    "Chair not stable"
+   ],
+   "easier": "Floor pike push-up (R13).",
+   "harder": null,
+   "img_start": "feet on a sturdy chair seat, hands on the floor, hips high above the shoulders, arms straight",
+   "img_end": "feet on the chair, elbows bent, top of head lowered near the floor in front of his hands, hips high",
+   "img_glow": "the shoulders (deltoids) strongest and the triceps lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "A09": {
+   "id": "A09",
+   "name": "Side plank reach-through",
+   "pattern": "Core: obliques",
+   "primary": [
+    "obliques"
+   ],
+   "secondary": [
+    "abs",
+    "upperback"
+   ],
+   "steps": [
+    "Side plank on your forearm, top arm reaching to the ceiling.",
+    "Rotate and thread the top arm under your body.",
+    "Rotate back open to the ceiling.",
+    "Hips stay high. Switch sides half way."
+   ],
+   "cues": [
+    "Hips high",
+    "Rotate from the ribs",
+    "Slow"
+   ],
+   "mistakes": [
+    "Hips dropping",
+    "Rushing",
+    "Shoulder collapsing"
+   ],
+   "easier": "Side plank (R09) without the reach.",
+   "harder": null,
+   "img_start": "side plank on forearm and feet with the top arm reaching straight up to the ceiling",
+   "img_end": "side plank on forearm and feet with the top arm threaded under his body, torso rotated toward the floor, hips high",
+   "img_glow": "the side of the waist (obliques)",
+   "why": "Fixes missing obliques; core included so all major muscle groups are covered.",
+   "sources": [
+    "ACSM26",
+    "ACSM09"
+   ]
+  },
+  "A10": {
+   "id": "A10",
+   "name": "Bridge walk-out",
+   "pattern": "Lower: hamstrings",
+   "primary": [
+    "hams",
+    "glutes"
+   ],
+   "secondary": [
+    "calves"
+   ],
+   "steps": [
+    "Lift into a glute bridge.",
+    "Keeping hips up, take small heel steps away from you until legs are nearly straight.",
+    "Walk the heels back in.",
+    "Lower and repeat."
+   ],
+   "cues": [
+    "Hips stay up",
+    "Small steps",
+    "Stop if you feel a cramp"
+   ],
+   "mistakes": [
+    "Hips dropping",
+    "Steps too big",
+    "Arching the back"
+   ],
+   "easier": "Glute bridge with feet slightly further away.",
+   "harder": null,
+   "img_start": "in a glute bridge with hips lifted, knees bent, feet flat near his buttocks",
+   "img_end": "still with hips lifted, heels walked out far so legs are nearly straight, body in a long straight line resting on heels",
+   "img_glow": "the back of the thighs (hamstrings) strongest and the buttocks lighter",
+   "why": "Hip/hamstring work so the back of the legs gets trained too (all major muscle groups).",
+   "sources": [
+    "ACSM26",
+    "WHO20",
+    "ACSM09"
+   ]
+  },
+  "A11": {
+   "id": "A11",
+   "name": "Prone towel lat pull",
+   "pattern": "Upper: pull",
+   "primary": [
+    "lats",
+    "upperback"
+   ],
+   "secondary": [
+    "lowback",
+    "biceps"
+   ],
+   "steps": [
+    "Lie face down holding a towel overhead, hands shoulder-width, pulling the towel tight.",
+    "Lift chest and arms slightly.",
+    "Pull the towel down behind your head toward your upper back, pulling it apart hard.",
+    "Reach back overhead. Keep the towel tight the whole time."
+   ],
+   "cues": [
+    "Pull the towel apart",
+    "Elbows down to ribs",
+    "Neck long"
+   ],
+   "mistakes": [
+    "Loose towel",
+    "Lifting the head",
+    "Shrugging"
+   ],
+   "easier": "Prone lat pull-down without the towel (B11).",
+   "harder": null,
+   "img_start": "lying face down holding a towel stretched tight between both hands overhead, arms and chest slightly lifted",
+   "img_end": "lying face down, towel pulled down behind his head to his upper back, elbows bent down toward his ribs, chest slightly lifted",
+   "img_glow": "the wide back muscles (lats) and the upper back",
+   "why": "One upper-body pull per session; inverted-row style pulling hit the lats hardest with the lowest low-back load (door row is a standing version; our inference).",
+   "sources": [
+    "IVE21",
+    "FEN09"
+   ]
+  },
+  "A12": {
+   "id": "A12",
+   "name": "Reverse plank",
+   "pattern": "Posture: back chain",
+   "primary": [
+    "glutes",
+    "upperback"
+   ],
+   "secondary": [
+    "hams",
+    "triceps",
+    "lowback"
+   ],
+   "steps": [
+    "Sit with legs straight, hands on the floor behind your hips, fingers forward.",
+    "Press up so your body is straight from shoulders to heels.",
+    "Squeeze your buttocks, open your chest.",
+    "Hold and breathe."
+   ],
+   "cues": [
+    "Chest open, shoulders back",
+    "Hips high",
+    "Neck neutral"
+   ],
+   "mistakes": [
+    "Hips sagging",
+    "Shrugging",
+    "Head dropped back"
+   ],
+   "easier": "Bent-knee reverse tabletop.",
+   "harder": null,
+   "img_start": "sitting on the floor with legs straight and hands on the floor behind his hips",
+   "img_end": "reverse plank with hips lifted, body straight from shoulders to heels, arms straight, chest open, face up",
+   "img_glow": "the buttocks, the back of the thighs, the upper back and back of the shoulders",
+   "why": "Prone arm lifts favour the middle/lower trapezius over the upper trapezius, good for posture balance.",
+   "sources": [
+    "COO07",
+    "ACSM26"
+   ]
+  },
+  "A13": {
+   "id": "A13",
+   "name": "Skater squat",
+   "pattern": "Lower: quad-dominant (single leg)",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hams"
+   ],
+   "steps": [
+    "Stand on one leg, the other knee bent behind you.",
+    "Reach your arms forward and bend the standing knee.",
+    "Lower the back knee toward a folded towel on the floor.",
+    "Drive up. Switch legs half way."
+   ],
+   "cues": [
+    "Standing knee over toes",
+    "Chest forward for balance",
+    "Control the bottom"
+   ],
+   "mistakes": [
+    "Knee caving",
+    "Dropping fast",
+    "Pushing off the back foot"
+   ],
+   "easier": "Reverse lunge (R07) or skater squat to a pillow stack.",
+   "harder": null,
+   "img_start": "standing on one leg, the other knee bent with that foot behind him, arms reaching forward",
+   "img_end": "deep single-leg squat with the back knee lowered nearly to the floor behind him, arms forward for balance",
+   "img_glow": "the front of the thigh (quadriceps) and the buttock of the standing leg",
+   "why": "A squat/lunge pattern each session; time-efficient plans need one leg-pressing exercise; mix of two-leg and one-leg work.",
+   "sources": [
+    "IVE21",
+    "ACSM09"
+   ]
+  },
+  "A14": {
+   "id": "A14",
+   "name": "Slow diamond push-up",
+   "pattern": "Upper: push",
+   "primary": [
+    "triceps",
+    "chest"
+   ],
+   "secondary": [
+    "delts"
+   ],
+   "steps": [
+    "Hands together under your chest, thumbs and index fingers forming a diamond.",
+    "Body straight.",
+    "Lower for 3 seconds toward your hands.",
+    "Push back up."
+   ],
+   "cues": [
+    "3 seconds down",
+    "Elbows back, not out",
+    "Straight line"
+   ],
+   "mistakes": [
+    "Elbows flaring",
+    "Hips sagging",
+    "Wrist pain (widen the hands)"
+   ],
+   "easier": "Close-grip push-up (R08).",
+   "harder": null,
+   "img_start": "high plank with straight arms and hands together under the chest forming a diamond, body straight",
+   "img_end": "bottom of a diamond push-up, chest near his hands, elbows bent back, body straight",
+   "img_glow": "the back of the upper arms (triceps) strongest and the chest lighter",
+   "why": "One upper-body push per session; push-ups built chest and triceps like bench press in a trial.",
+   "sources": [
+    "IVE21",
+    "KIK17"
+   ]
+  },
+  "A15": {
+   "id": "A15",
+   "name": "Bear crawl",
+   "pattern": "Core: anti-rotation",
+   "primary": [
+    "abs",
+    "delts"
+   ],
+   "secondary": [
+    "quads",
+    "obliques"
+   ],
+   "steps": [
+    "Start on hands and knees, then lift your knees one inch off the floor.",
+    "Keep your back flat like a table.",
+    "Crawl forward with small steps, opposite hand and foot together.",
+    "Crawl back. Keep knees low."
+   ],
+   "cues": [
+    "Back flat, hips low",
+    "Small steps",
+    "Knees just above the floor"
+   ],
+   "mistakes": [
+    "Hips high",
+    "Big steps",
+    "Twisting"
+   ],
+   "easier": "Bear hold in place (no crawling).",
+   "harder": null,
+   "img_start": "bear position on hands and feet with knees hovering just above the floor, back flat",
+   "img_end": "crawling forward, right hand and left foot stepping forward, knees still low, back flat",
+   "img_glow": "the belly, the shoulders and the front of the thighs",
+   "why": "Core held still (isometric/anti-movement); position stands include isometric actions and all major groups.",
+   "sources": [
+    "ACSM09",
+    "ACSM26"
+   ]
+  },
+  "A16": {
+   "id": "A16",
+   "name": "Slow single-leg calf raise on a step",
+   "pattern": "Lower: calves",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [],
+   "steps": [
+    "Stand on the edge of a stair on one foot, heel hanging off, hand on the rail.",
+    "Lower your heel below the step for 3 seconds.",
+    "Rise as high as you can.",
+    "Pause 1 second. Switch legs half way."
+   ],
+   "cues": [
+    "Full stretch at the bottom",
+    "Pause at the top",
+    "Hold the rail"
+   ],
+   "mistakes": [
+    "Bouncing",
+    "Bending the knee",
+    "No hand support"
+   ],
+   "easier": "Single-leg calf raise on the floor (R10).",
+   "harder": null,
+   "img_start": "standing on one foot on the edge of a stair step, heel dropped below the step, hand on the rail",
+   "img_end": "up on the ball of one foot on the step edge, heel high, hand on the rail",
+   "img_glow": "the calf of the standing leg",
+   "why": "Calves are a major muscle group; trained at least twice a week across the plan.",
+   "sources": [
+    "WHO20",
+    "SCH16"
+   ]
+  },
+  "A17": {
+   "id": "A17",
+   "name": "Door towel row-to-curl",
+   "pattern": "Upper: pull (back + arms)",
+   "primary": [
+    "biceps",
+    "lats",
+    "upperback"
+   ],
+   "secondary": [],
+   "steps": [
+    "Towel around the handles of a sturdy closed door that opens away from you; lean back deep.",
+    "Row your chest to your hands.",
+    "At the top, curl your hands up to your forehead.",
+    "Reverse slowly: un-curl, then lower."
+   ],
+   "cues": [
+    "Row first, then curl",
+    "Body straight",
+    "Slow down"
+   ],
+   "mistakes": [
+    "Door not latched",
+    "Hips sagging",
+    "Rushing"
+   ],
+   "easier": "Door towel biceps curl (R11).",
+   "harder": null,
+   "img_start": "leaning back deeply with straight arms holding a towel looped around a closed door handle, body straight",
+   "img_end": "pulled close to the door with elbows bent high and hands curled up near his forehead, body straight",
+   "img_glow": "the front of the upper arms (biceps) and the wide back muscles (lats)",
+   "why": "One upper-body pull per session; inverted-row style pulling hit the lats hardest with the lowest low-back load (door row is a standing version; our inference).",
+   "sources": [
+    "IVE21",
+    "FEN09"
+   ]
+  },
+  "A18": {
+   "id": "A18",
+   "name": "Prone cobra hold",
+   "pattern": "Posture: back chain",
+   "primary": [
+    "upperback",
+    "lowback"
+   ],
+   "secondary": [
+    "glutes"
+   ],
+   "steps": [
+    "Lie face down, arms by your sides, palms down.",
+    "Lift your chest slightly, turn thumbs out and squeeze shoulder blades back and down.",
+    "Lift hands off the floor; keep looking at the floor.",
+    "Hold and breathe."
+   ],
+   "cues": [
+    "Small lift, long neck",
+    "Thumbs out",
+    "Squeeze buttocks gently"
+   ],
+   "mistakes": [
+    "Cranking the head up",
+    "Big back arch",
+    "Holding breath"
+   ],
+   "easier": "Prone T raise (B17).",
+   "harder": null,
+   "img_start": "lying face down on a mat, arms by his sides, palms down, forehead down",
+   "img_end": "prone cobra: chest slightly lifted, arms lifted off the floor by his sides with thumbs turned out, shoulder blades squeezed, looking at the floor",
+   "img_glow": "the upper back, the back of the shoulders and the lower back muscles",
+   "why": "Prone arm lifts favour the middle/lower trapezius over the upper trapezius, good for posture balance.",
+   "sources": [
+    "COO07",
+    "ACSM26"
+   ]
+  }
+ },
+ "warmup": [
+  {
+   "id": "W1",
+   "name": "March in place",
+   "secs": 30,
+   "how": "Lift your knees, swing your arms, stand tall.",
+   "start": "standing tall marching, right knee lifted to hip height, left arm forward",
+   "end": "marching with left knee lifted to hip height, right arm forward"
+  },
+  {
+   "id": "W2",
+   "name": "Arm circles",
+   "secs": 30,
+   "how": "Big slow circles: 15 seconds forward, 15 seconds back.",
+   "start": "standing with both arms straight out to the sides at shoulder height",
+   "end": "standing with both straight arms raised overhead in the middle of a big circle"
+  },
+  {
+   "id": "W3",
+   "name": "Bodyweight good morning",
+   "secs": 30,
+   "how": "Soft knees, push your hips back with a flat back, then stand tall.",
+   "start": "standing tall with hands crossed on his chest",
+   "end": "hips pushed back and torso tilted forward with a flat back, hands on chest"
+  },
+  {
+   "id": "W4",
+   "name": "Squat to reach",
+   "secs": 30,
+   "how": "Easy half squat, then stand and reach both arms overhead.",
+   "start": "in an easy half squat with hands together at chest",
+   "end": "standing tall reaching both arms straight overhead"
+  }
+ ],
+ "cooldown": [
+  {
+   "id": "C1",
+   "name": "Doorway chest stretch",
+   "secs": 30,
+   "how": "Forearm on a door frame, step through gently until you feel the chest stretch. 15 seconds each side.",
+   "start": "standing in a doorway with one forearm on the door frame at shoulder height",
+   "end": "stepped forward through the doorway, chest gently stretched, forearm still on the frame"
+  },
+  {
+   "id": "C2",
+   "name": "Child's pose",
+   "secs": 30,
+   "how": "Knees wide, sit back toward your heels, arms long, breathe slowly.",
+   "start": "kneeling on all fours on a mat",
+   "end": "in child's pose, sitting back on his heels with arms stretched forward on the floor and forehead down"
+  }
+ ],
+ "sources": {
+  "ACSM26": {
+   "title": "ACSM 2026 position stand: resistance training prescription (overview of 137 reviews)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/"
+  },
+  "ACSM09": {
+   "title": "ACSM 2009 position stand: progression models in resistance training",
+   "url": "https://doi.org/10.1249/mss.0b013e3181915670"
+  },
+  "WHO20": {
+   "title": "WHO 2020 guidelines on physical activity (Bull et al., BJSM)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/"
+  },
+  "SCH17": {
+   "title": "Schoenfeld et al. 2017: weekly sets dose-response meta-analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27433992/"
+  },
+  "SCH16": {
+   "title": "Schoenfeld et al. 2016: training frequency meta-analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27102172/"
+  },
+  "UMB22": {
+   "title": "Bernardez-Vazquez et al. 2022: umbrella review of hypertrophy variables",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9302196/"
+  },
+  "IVE21": {
+   "title": "Iversen et al. 2021: designing time-efficient strength training",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+  },
+  "PLO22": {
+   "title": "Plotkin et al. 2022: progressing reps vs load",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36199287/"
+  },
+  "KIK17": {
+   "title": "Kikuchi & Nakazato 2017: push-ups vs bench press",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/"
+  },
+  "FEN09": {
+   "title": "Fenwick et al. 2009: rowing exercises, muscle activation and spine load",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19197209/"
+  },
+  "COO07": {
+   "title": "Cools et al. 2007: scapular muscle balance exercises",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17606671/"
+  }
+ }
+}
