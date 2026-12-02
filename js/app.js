@@ -195,7 +195,7 @@ function picture(src, alt, className) {
 
 function brand(sub) {
   return el("div", { class: "brand" }, [
-    picture("images/moseley-icon.jpg", "", "brand-avatar"),
+    picture("images/moseley-app-icon-192.png", "", "brand-avatar"),
     el("div", {}, [
       el("div", { class: "brand-name", text: "Moseley" }),
       sub ? el("div", { class: "brand-sub", text: sub }) : null,
